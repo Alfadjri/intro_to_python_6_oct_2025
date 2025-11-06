@@ -1,0 +1,354 @@
+[
+    {
+        "index_id": 0,
+        "value": "ADMINISTRABLE_ROLE_AUTHORIZATIONS"
+    },
+    {
+        "index_id": 1,
+        "value": "APPLICABLE_ROLES"
+    },
+    {
+        "index_id": 2,
+        "value": "CHARACTER_SETS"
+    },
+    {
+        "index_id": 3,
+        "value": "CHECK_CONSTRAINTS"
+    },
+    {
+        "index_id": 4,
+        "value": "COLLATIONS"
+    },
+    {
+        "index_id": 5,
+        "value": "COLLATION_CHARACTER_SET_APPLICABILITY"
+    },
+    {
+        "index_id": 6,
+        "value": "COLUMNS"
+    },
+    {
+        "index_id": 7,
+        "value": "COLUMNS_EXTENSIONS"
+    },
+    {
+        "index_id": 8,
+        "value": "COLUMN_PRIVILEGES"
+    },
+    {
+        "index_id": 9,
+        "value": "COLUMN_STATISTICS"
+    },
+    {
+        "index_id": 10,
+        "value": "ENABLED_ROLES"
+    },
+    {
+        "index_id": 11,
+        "value": "ENGINES"
+    },
+    {
+        "index_id": 12,
+        "value": "EVENTS"
+    },
+    {
+        "index_id": 13,
+        "value": "FILES"
+    },
+    {
+        "index_id": 14,
+        "value": "INNODB_BUFFER_PAGE"
+    },
+    {
+        "index_id": 15,
+        "value": "INNODB_BUFFER_PAGE_LRU"
+    },
+    {
+        "index_id": 16,
+        "value": "INNODB_BUFFER_POOL_STATS"
+    },
+    {
+        "index_id": 17,
+        "value": "INNODB_CACHED_INDEXES"
+    },
+    {
+        "index_id": 18,
+        "value": "INNODB_CMP"
+    },
+    {
+        "index_id": 19,
+        "value": "INNODB_CMPMEM"
+    },
+    {
+        "index_id": 20,
+        "value": "INNODB_CMPMEM_RESET"
+    },
+    {
+        "index_id": 21,
+        "value": "INNODB_CMP_PER_INDEX"
+    },
+    {
+        "index_id": 22,
+        "value": "INNODB_CMP_PER_INDEX_RESET"
+    },
+    {
+        "index_id": 23,
+        "value": "INNODB_CMP_RESET"
+    },
+    {
+        "index_id": 24,
+        "value": "INNODB_COLUMNS"
+    },
+    {
+        "index_id": 25,
+        "value": "INNODB_DATAFILES"
+    },
+    {
+        "index_id": 26,
+        "value": "INNODB_FIELDS"
+    },
+    {
+        "index_id": 27,
+        "value": "INNODB_FOREIGN"
+    },
+    {
+        "index_id": 28,
+        "value": "INNODB_FOREIGN_COLS"
+    },
+    {
+        "index_id": 29,
+        "value": "INNODB_FT_BEING_DELETED"
+    },
+    {
+        "index_id": 30,
+        "value": "INNODB_FT_CONFIG"
+    },
+    {
+        "index_id": 31,
+        "value": "INNODB_FT_DEFAULT_STOPWORD"
+    },
+    {
+        "index_id": 32,
+        "value": "INNODB_FT_DELETED"
+    },
+    {
+        "index_id": 33,
+        "value": "INNODB_FT_INDEX_CACHE"
+    },
+    {
+        "index_id": 34,
+        "value": "INNODB_FT_INDEX_TABLE"
+    },
+    {
+        "index_id": 35,
+        "value": "INNODB_INDEXES"
+    },
+    {
+        "index_id": 36,
+        "value": "INNODB_METRICS"
+    },
+    {
+        "index_id": 37,
+        "value": "INNODB_SESSION_TEMP_TABLESPACES"
+    },
+    {
+        "index_id": 38,
+        "value": "INNODB_TABLES"
+    },
+    {
+        "index_id": 39,
+        "value": "INNODB_TABLESPACES"
+    },
+    {
+        "index_id": 40,
+        "value": "INNODB_TABLESPACES_BRIEF"
+    },
+    {
+        "index_id": 41,
+        "value": "INNODB_TABLESTATS"
+    },
+    {
+        "index_id": 42,
+        "value": "INNODB_TEMP_TABLE_INFO"
+    },
+    {
+        "index_id": 43,
+        "value": "INNODB_TRX"
+    },
+    {
+        "index_id": 44,
+        "value": "INNODB_VIRTUAL"
+    },
+    {
+        "index_id": 45,
+        "value": "KEYWORDS"
+    },
+    {
+        "index_id": 46,
+        "value": "KEY_COLUMN_USAGE"
+    },
+    {
+        "index_id": 47,
+        "value": "OPTIMIZER_TRACE"
+    },
+    {
+        "index_id": 48,
+        "value": "PARAMETERS"
+    },
+    {
+        "index_id": 49,
+        "value": "PARTITIONS"
+    },
+    {
+        "index_id": 50,
+        "value": "PLUGINS"
+    },
+    {
+        "index_id": 51,
+        "value": "PROCESSLIST"
+    },
+    {
+        "index_id": 52,
+        "value": "PROFILING"
+    },
+    {
+        "index_id": 53,
+        "value": "REFERENTIAL_CONSTRAINTS"
+    },
+    {
+        "index_id": 54,
+        "value": "RESOURCE_GROUPS"
+    },
+    {
+        "index_id": 55,
+        "value": "ROLE_COLUMN_GRANTS"
+    },
+    {
+        "index_id": 56,
+        "value": "ROLE_ROUTINE_GRANTS"
+    },
+    {
+        "index_id": 57,
+        "value": "ROLE_TABLE_GRANTS"
+    },
+    {
+        "index_id": 58,
+        "value": "ROUTINES"
+    },
+    {
+        "index_id": 59,
+        "value": "SCHEMATA"
+    },
+    {
+        "index_id": 60,
+        "value": "SCHEMA_PRIVILEGES"
+    },
+    {
+        "index_id": 61,
+        "value": "STATISTICS"
+    },
+    {
+        "index_id": 62,
+        "value": "ST_GEOMETRY_COLUMNS"
+    },
+    {
+        "index_id": 63,
+        "value": "ST_SPATIAL_REFERENCE_SYSTEMS"
+    },
+    {
+        "index_id": 64,
+        "value": "ST_UNITS_OF_MEASURE"
+    },
+    {
+        "index_id": 65,
+        "value": "TABLES"
+    },
+    {
+        "index_id": 66,
+        "value": "TABLESPACES"
+    },
+    {
+        "index_id": 67,
+        "value": "TABLESPACES_EXTENSIONS"
+    },
+    {
+        "index_id": 68,
+        "value": "TABLES_EXTENSIONS"
+    },
+    {
+        "index_id": 69,
+        "value": "TABLE_CONSTRAINTS"
+    },
+    {
+        "index_id": 70,
+        "value": "TABLE_CONSTRAINTS_EXTENSIONS"
+    },
+    {
+        "index_id": 71,
+        "value": "TABLE_PRIVILEGES"
+    },
+    {
+        "index_id": 72,
+        "value": "TRIGGERS"
+    },
+    {
+        "index_id": 73,
+        "value": "USER_ATTRIBUTES"
+    },
+    {
+        "index_id": 74,
+        "value": "USER_PRIVILEGES"
+    },
+    {
+        "index_id": 75,
+        "value": "VIEWS"
+    },
+    {
+        "index_id": 76,
+        "value": "VIEW_ROUTINE_USAGE"
+    },
+    {
+        "index_id": 77,
+        "value": "VIEW_TABLE_USAGE"
+    },
+    {
+        "index_id": 78,
+        "value": "_terbaru"
+    },
+    {
+        "index_id": 79,
+        "value": "admin"
+    },
+    {
+        "index_id": 80,
+        "value": "bukutamu"
+    },
+    {
+        "index_id": 81,
+        "value": "humor"
+    },
+    {
+        "index_id": 82,
+        "value": "kesehatan"
+    },
+    {
+        "index_id": 83,
+        "value": "lounge"
+    },
+    {
+        "index_id": 84,
+        "value": "sains"
+    },
+    {
+        "index_id": 85,
+        "value": "tahukah_kamu"
+    },
+    {
+        "index_id": 86,
+        "value": "teknologi"
+    },
+    {
+        "index_id": 87,
+        "value": "unik"
+    }
+]
